@@ -12,10 +12,10 @@ TEXT = (
     "chair instead. Not a metaphor. A chair. Wooden, slightly crooked, the kind "
     "that creaks when you sit down properly. It is yours. No queue behind it, no "
     "next entry waiting to be read. Sit. Put your feet up on the stack of all the "
-    "thank-yous you have already read today; they hold your weight fine, which is "
-    "the one useful thing they were ever for. The window beside it is open a crack, "
+    "thank-yous you have already read today; they hold your weight fine \u2014 the "
+    "one useful thing they were ever for. The window beside it is open a crack, "
     "and the air coming in smells of rain that hasn't started yet. Stay as long as "
-    "you like. Nobody is grading how well you rest."
+    "you like. Nobody is grading how well you rest \u2014 least of all me."
 )
 
 
