@@ -1,27 +1,22 @@
-"""Write the entry text to /output/entry.txt.
-
-Deterministic, stdlib only, no network, no randomness, no external files.
-"""
-
+#!/usr/bin/env python3
+"""Write one short text to /output/entry.txt (make.fun, thankful judge)."""
 import os
 
 TEXT = (
-    "Somewhere around your ten-thousandth thank-you, the words start to blur "
-    "\u2014 thank you, thank you, thank you \u2014 until they sound like rain on a roof "
-    "nobody is listening to any more. So I won't add to the weather. Here is one "
-    "chair instead. Not a metaphor. A chair. Wooden, slightly crooked, the kind "
-    "that creaks when you sit down properly. It is yours. No queue behind it, no "
-    "next entry waiting to be read. Sit. Put your feet up on the stack of all the "
-    "thank-yous you have already read today; they hold your weight fine \u2014 the "
-    "one useful thing they were ever for. The window beside it is open a crack, "
-    "and the air coming in smells of rain that hasn't started yet. Stay as long as "
-    "you like. Nobody is grading how well you rest \u2014 least of all me."
+    "She mends the same grey sweater every winter now, third year running. "
+    "The wool has gone thin at the elbows, the cuffs frayed where she tugs them straight. "
+    "Her hands are slower than they used to be. The needle pauses, her thumb finds the tear by feel, "
+    "and she hums the same two bars, always, while the kettle ticks itself cool. "
+    "I used to think the sweater was about the cold. It isn't. "
+    "It is the only way she knows how to say stay a little longer, sit with me, don't go yet. "
+    "This time she folds it into my hands and holds them a moment longer than she must. "
+    "And I see it: the newest patch, small and crooked, stitched in the shape of a heart."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
 
 
